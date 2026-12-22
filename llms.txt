@@ -1,31 +1,51 @@
-# 俞强律师 · 民商事诉讼
+# 俞强律师 · 民商事诉讼 | Yu Qiang, Attorney at Law
 
-> 上海君澜律师事务所高级合伙人俞强律师的民商事诉讼业务站点。专注一审、二审、再审、检察监督、保全与执行。
+> 上海君澜律师事务所高级合伙人俞强律师的民商事诉讼业务站点（中英双语）。
+> Bilingual site of Yu Qiang, Senior Partner at Shanghai Junlan Law Firm, on civil and commercial litigation.
 
-## 律师
-- 姓名：俞强
-- 职务：上海君澜律师事务所 高级合伙人
-- 学历：北京大学法学院 法律硕士
-- 执业证号：13101201210159547
-- 执业年限：十余年
-- 案件量：个人承办 600 余件，团队参与 700 余件
-- 覆盖法院：上海、江苏、浙江、安徽等地高级人民法院及最高人民法院
-- 其他资格：证券、基金、期货从业资格；专利代理师资格
-- 专业认证：2020 年上海市律师协会金融证券保险专业认证；2024 年君澜专业领航奖
+## 律师 / Lawyer
+- 姓名 Name：俞强 / Yu Qiang
+- 职务 Title：上海君澜律师事务所 高级合伙人 / Senior Partner, Shanghai Junlan Law Firm
+- 学历 Education：北京大学法学院 法律硕士 / LL.M., Peking University Law School
+- 执业证号 PRC Bar No.：13101201210159547
+- 执业年限 Experience：十余年 / 10+ years
+- 案件量 Caseload：个人承办 600 余件、团队参与 700 余件 / 600+ cases led personally, 700+ as team member
+- 覆盖法院 Courts：上海、江苏、浙江、安徽高院及最高人民法院 / Shanghai, Jiangsu, Zhejiang, Anhui high courts and the SPC
+- 其他资格 Other qualifications：证券、基金、期货从业资格；专利代理师 / securities, fund and futures practitioner; patent agent
+- 专业认证 Recognition：2020 上海市律协金融证券保险专业认证；2024 君澜专业领航奖 / 2020 Shanghai Bar Association finance accreditation; 2024 Professional Leadership Award
 
-## 联系方式
-- 手机/微信：139 1804 3509
-- 邮箱：13918043509@139.com
-- 律所总机：021-58772770
-- 地址：上海市浦东新区世纪大道 1198 号世纪汇广场一座 12 楼
+## 联系方式 / Contact
+- 手机·微信 Mobile / WeChat：139 1804 3509（+86 139 1804 3509）
+- 邮箱 Email：13918043509@139.com
+- 律所总机 Switchboard：021-58772770（+86 21 5877 2770）
+- 地址 Address：上海市浦东新区世纪大道 1198 号世纪汇广场一座 12 楼 / 12F, Tower 1, Century Link Plaza, 1198 Century Avenue, Pudong, Shanghai, China
 
-## 业务
+## 中文页面
+- 首页：https://yuqiang-litigation.pages.dev/
+- 业务与程序地图：https://yuqiang-litigation.pages.dev/services.html
 - 一审起诉与应诉：https://yuqiang-litigation.pages.dev/yishen.html
 - 二审上诉与答辩：https://yuqiang-litigation.pages.dev/ershen.html
 - 再审申请：https://yuqiang-litigation.pages.dev/zaishen.html
 - 检察监督与抗诉：https://yuqiang-litigation.pages.dev/kangsu.html
 - 财产保全：https://yuqiang-litigation.pages.dev/baochuan.html
 - 强制执行：https://yuqiang-litigation.pages.dev/zhixing.html
+- 律师：https://yuqiang-litigation.pages.dev/lawyer.html
+- 问答：https://yuqiang-litigation.pages.dev/faq.html
+- 联系：https://yuqiang-litigation.pages.dev/contact.html
 
-## 说明
-本站点内容为一般性法律信息，不构成法律意见，不作胜诉承诺。数据统计截至 2026 年。
+## English pages
+- Home: https://yuqiang-litigation.pages.dev/en/
+- Practice map: https://yuqiang-litigation.pages.dev/en/services.html
+- First instance: https://yuqiang-litigation.pages.dev/en/yishen.html
+- Appeal: https://yuqiang-litigation.pages.dev/en/ershen.html
+- Retrial: https://yuqiang-litigation.pages.dev/en/zaishen.html
+- Procuratorial supervision: https://yuqiang-litigation.pages.dev/en/kangsu.html
+- Asset preservation: https://yuqiang-litigation.pages.dev/en/baochuan.html
+- Enforcement: https://yuqiang-litigation.pages.dev/en/zhixing.html
+- Lawyer: https://yuqiang-litigation.pages.dev/en/lawyer.html
+- FAQ: https://yuqiang-litigation.pages.dev/en/faq.html
+- Contact: https://yuqiang-litigation.pages.dev/en/contact.html
+
+## 说明 / Note
+本站内容为一般性法律信息，不构成法律意见，不作胜诉承诺。数据统计截至 2026 年。
+General legal information only, not legal advice; no promise of any outcome. Figures as of 2026.
