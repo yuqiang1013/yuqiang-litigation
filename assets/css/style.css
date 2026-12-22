@@ -1,14 +1,14 @@
-/* 俞强律师 · 民商事诉讼 ｜ 极简排印版 */
+/* 俞强律师 · 民商事诉讼 ｜ 极简排印版 · 宣纸朱砂 */
 :root{
-  --ink:#111312;
-  --grey:#5f6360;
-  --grey-2:#3d4240;
-  --muted:#8b8e89;
-  --paper:#faf9f6;
-  --paper-2:#f2f1ec;
-  --line:#e3e1d8;
-  --line-2:#cfcec4;
-  --clay:#9a6543;
+  --ink:#191612;
+  --grey:#5c574e;
+  --grey-2:#3a362f;
+  --muted:#8d8778;
+  --paper:#fbf7ef;
+  --paper-2:#f4eee1;
+  --line:#e6ddcc;
+  --line-2:#d2c7b1;
+  --clay:#9e2b1e;
   --serif:"Noto Serif SC","Source Han Serif SC","Songti SC",STSong,"SimSun",serif;
   --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
   --w:1080px;
@@ -27,7 +27,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.4;letter-spac
 .measure{max-width:720px}
 
 /* ---------- 顶部联系条 ---------- */
-.strip{border-bottom:1px solid var(--line);font-size:12px;letter-spacing:.14em;color:var(--grey)}
+.strip{border-bottom:1px solid var(--line);background:var(--paper-2);font-size:12px;letter-spacing:.14em;color:var(--grey)}
 .strip .wrap{display:flex;justify-content:center;align-items:center;gap:34px;min-height:42px;flex-wrap:wrap}
 .strip a{display:inline-flex;align-items:center;gap:8px}
 .strip a:hover{color:var(--clay)}
@@ -40,7 +40,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.4;letter-spac
 .brand .sub{display:block;margin-top:9px;font-size:11.5px;letter-spacing:.32em;color:var(--muted);text-transform:uppercase}
 .nav{display:flex;justify-content:center;gap:36px;margin-top:28px;padding-bottom:20px;flex-wrap:wrap}
 .nav a{font-size:13.5px;letter-spacing:.1em;color:var(--grey-2);position:relative;padding-bottom:5px}
-.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ink);transform:scaleX(0);transition:.25s;transform-origin:left}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--clay);transform:scaleX(0);transition:.25s;transform-origin:left}
 .nav a:hover::after,.nav a.on::after{transform:scaleX(1)}
 .nav a.on{color:var(--ink)}
 .nav-toggle{display:none}
@@ -50,7 +50,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.4;letter-spac
 .hero .kicker{font-size:11.5px;letter-spacing:.34em;color:var(--clay);text-transform:uppercase}
 .hero h1{font-size:clamp(30px,4.4vw,54px);line-height:1.42;margin:26px auto 0;max-width:19em;letter-spacing:.03em;text-wrap:balance}
 p{text-wrap:pretty}
-.hero .lede{max-width:35em;margin:28px auto 0;color:var(--grey);font-size:16.5px;line-height:1.95}
+.hero .lede{max-width:35em;margin:28px auto 0;color:var(--grey);font-size:16.5px;line-height:1.95;text-wrap:balance}
 .hero .acts{margin-top:40px;display:flex;justify-content:center;gap:38px;flex-wrap:wrap}
 .tlink{font-size:13.5px;letter-spacing:.12em;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:4px;display:inline-flex;align-items:center;gap:9px}
 .tlink:hover{color:var(--clay);border-color:var(--clay)}
@@ -59,7 +59,7 @@ p{text-wrap:pretty}
 
 /* ---------- 图片带 ---------- */
 .figband{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.figband img{width:100%;height:clamp(220px,34vw,420px);object-fit:cover}
+.figband img{width:100%;height:clamp(220px,34vw,420px);object-fit:cover;filter:sepia(.05) saturate(.96) brightness(1.02)}
 .figband .cap{padding:14px 0;font-size:12px;letter-spacing:.1em;color:var(--muted);text-align:center}
 
 /* ---------- 三条主线 ---------- */
@@ -86,7 +86,7 @@ p{text-wrap:pretty}
 /* ---------- 关于 ---------- */
 .about{display:grid;grid-template-columns:300px minmax(0,1fr);gap:56px;align-items:start}
 .about .ph{position:relative}
-.about .ph img{width:100%;filter:saturate(.94)}
+.about .ph img{width:100%;filter:sepia(.06) saturate(.93)}
 .about .ph .cap{margin-top:12px;font-size:11.5px;letter-spacing:.08em;color:var(--muted);line-height:1.7}
 .about h2{font-size:clamp(22px,2.6vw,30px);line-height:1.5}
 .about p{margin-top:18px;color:var(--grey);font-size:15.5px}
@@ -164,11 +164,11 @@ p{text-wrap:pretty}
 .footer li{margin-bottom:8px}
 .footer a:hover{color:var(--clay)}
 .footer .base{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--muted);letter-spacing:.04em}
-.footer .disc{margin-top:20px;font-size:11.5px;line-height:1.95;color:#9a9d98;max-width:900px}
+.footer .disc{margin-top:20px;font-size:11.5px;line-height:1.95;color:#9c9585;max-width:900px}
 
 /* ---------- 浮动 ---------- */
 .fab{position:fixed;right:20px;bottom:22px;display:flex;flex-direction:column;gap:8px;z-index:60}
-.fab a{width:44px;height:44px;border:1px solid var(--line-2);background:rgba(250,249,246,.94);display:grid;place-items:center;color:var(--grey-2);transition:.22s}
+.fab a{width:44px;height:44px;border:1px solid var(--line-2);background:rgba(251,247,239,.94);display:grid;place-items:center;color:var(--grey-2);transition:.22s}
 .fab a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
 .fab svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.5}
 
