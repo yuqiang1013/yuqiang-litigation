@@ -1,0 +1,31 @@
+# 俞强律师 · 民商事诉讼
+
+> 上海君澜律师事务所高级合伙人俞强律师的民商事诉讼业务站点。专注一审、二审、再审、检察监督、保全与执行。
+
+## 律师
+- 姓名：俞强
+- 职务：上海君澜律师事务所 高级合伙人
+- 学历：北京大学法学院 法律硕士
+- 执业证号：13101201210159547
+- 执业年限：十余年
+- 案件量：个人承办 600 余件，团队参与 700 余件
+- 覆盖法院：上海、江苏、浙江、安徽等地高级人民法院及最高人民法院
+- 其他资格：证券、基金、期货从业资格；专利代理师资格
+- 专业认证：2020 年上海市律师协会金融证券保险专业认证；2024 年君澜专业领航奖
+
+## 联系方式
+- 手机/微信：139 1804 3509
+- 邮箱：13918043509@139.com
+- 律所总机：021-58772770
+- 地址：上海市浦东新区世纪大道 1198 号世纪汇广场一座 12 楼
+
+## 业务
+- 一审起诉与应诉：https://yuqiang-litigation.pages.dev/yishen.html
+- 二审上诉与答辩：https://yuqiang-litigation.pages.dev/ershen.html
+- 再审申请：https://yuqiang-litigation.pages.dev/zaishen.html
+- 检察监督与抗诉：https://yuqiang-litigation.pages.dev/kangsu.html
+- 财产保全：https://yuqiang-litigation.pages.dev/baochuan.html
+- 强制执行：https://yuqiang-litigation.pages.dev/zhixing.html
+
+## 说明
+本站点内容为一般性法律信息，不构成法律意见，不作胜诉承诺。数据统计截至 2026 年。
